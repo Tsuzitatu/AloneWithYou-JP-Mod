@@ -1,0 +1,19 @@
+# Compiled Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Game binaries, backups, and generated release artifacts
+*.win
+*.pre-jp-bak
+*.probebak
+*.jp-tmp
+*.awypatch
+dist/
+_verify_tmp/
+
+# Preview renders and local scratch
+*.png
+.vscode/
+.DS_Store
+Thumbs.db
